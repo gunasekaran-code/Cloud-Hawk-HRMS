@@ -1,0 +1,292 @@
+[22-Jun-2026 11:55:29 Asia/Kolkata] SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`geoattend_pro`.`users`, CONSTRAINT `fk_users_department` FOREIGN KEY (`department_id`) REFERENCES `departments` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(51): PDOStatement->execute(Array)
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(73): App\Core\Database::run('INSERT INTO use...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Models\BaseModel.php(38): App\Core\Database::insert('INSERT INTO use...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\EmployeeController.php(236): App\Models\BaseModel::create(Array)
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\EmployeeController->import(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(148): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[22-Jun-2026 12:29:23 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in D:\xampp\htdocs\GeoAttendPro\backend\database\_check.php on line 7
+[22-Jun-2026 12:29:23 Asia/Kolkata] PHP Deprecated:  password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated in D:\xampp\htdocs\GeoAttendPro\backend\database\_check.php on line 7
+[13-Jul-2026 10:15:00 Asia/Kolkata] App\Models\Message::markRead(): Return value must be of type int, PDOStatement returned
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MessageController.php(47): App\Models\Message::markRead(1, 2)
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MessageController->thread(Object(App\Core\Request))
+#2 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(348): App\Core\Router->dispatch(Object(App\Core\Request))
+#3 {main}
+[13-Jul-2026 10:15:12 Asia/Kolkata] App\Models\Message::markRead(): Return value must be of type int, PDOStatement returned
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MessageController.php(47): App\Models\Message::markRead(1, 2)
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MessageController->thread(Object(App\Core\Request))
+#2 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(348): App\Core\Router->dispatch(Object(App\Core\Request))
+#3 {main}
+[05-Sep-2026 10:31:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cwhycofr_cloud'@'localhost' (using password: YES)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Auth.php(47): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Middleware\AuthMiddleware.php(20): App\Core\Auth::authenticate(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(56): App\Middleware\AuthMiddleware->handle(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[05-Sep-2026 10:31:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cwhycofr_cloud'@'localhost' (using password: YES)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Auth.php(47): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Middleware\AuthMiddleware.php(20): App\Core\Auth::authenticate(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(56): App\Middleware\AuthMiddleware->handle(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[05-Sep-2026 10:31:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cwhycofr_cloud'@'localhost' (using password: YES)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Auth.php(47): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Middleware\AuthMiddleware.php(20): App\Core\Auth::authenticate(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(56): App\Middleware\AuthMiddleware->handle(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[05-Sep-2026 11:56:26 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cwhycofr_cloud'@'localhost' (using password: YES)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Models\User.php(49): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\AuthController.php(31): App\Models\User::findByEmail('superadmin@geoa...')
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\AuthController->login(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[05-Sep-2026 11:57:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Auth.php(47): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Middleware\AuthMiddleware.php(20): App\Core\Auth::authenticate(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(56): App\Middleware\AuthMiddleware->handle(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[05-Sep-2026 11:57:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Auth.php(47): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Middleware\AuthMiddleware.php(20): App\Core\Auth::authenticate(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(56): App\Middleware\AuthMiddleware->handle(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[05-Sep-2026 11:57:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): App\Core\Database::connection()
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT * FROM u...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Auth.php(47): App\Core\Database::fetch('SELECT * FROM u...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Middleware\AuthMiddleware.php(20): App\Core\Auth::authenticate(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(56): App\Middleware\AuthMiddleware->handle(Object(App\Core\Request))
+#5 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#6 {main}
+[25-Sep-2026 15:00:14 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-145adbcd1bcsm6270559c88.14 - gsmtp
+[25-Sep-2026 15:00:20 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-341463ec3ecsm5510571eec.31 - gsmtp
+[26-Sep-2026 18:06:37 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-3416e4c2f50sm14389615eec.27 - gsmtp
+[01-Oct-2026 11:40:39 Asia/Kolkata] SQLSTATE[HY000]: General error: 1364 Field 'company_id' doesn't have a default value
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(51): PDOStatement->execute(Array)
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(73): App\Core\Database::run('INSERT INTO mon...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(61): App\Core\Database::insert('INSERT INTO mon...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->store(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:40:43 Asia/Kolkata] SQLSTATE[HY000]: General error: 1364 Field 'company_id' doesn't have a default value
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(51): PDOStatement->execute(Array)
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(73): App\Core\Database::run('INSERT INTO mon...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(61): App\Core\Database::insert('INSERT INTO mon...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->store(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:41:59 Asia/Kolkata] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 't') . '
+             ORDER BY t.year DESC, t.month DESC' at line 3
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT t.*, u.f...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(63): App\Core\Database::run('SELECT t.*, u.f...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(25): App\Core\Database::fetchAll('SELECT t.*, u.f...')
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->index(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:42:19 Asia/Kolkata] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 't') . '
+             ORDER BY t.year DESC, t.month DESC' at line 3
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT t.*, u.f...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(63): App\Core\Database::run('SELECT t.*, u.f...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(25): App\Core\Database::fetchAll('SELECT t.*, u.f...')
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->index(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:43:35 Asia/Kolkata] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 't') . '
+             ORDER BY t.year DESC, t.month DESC' at line 3
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT t.*, u.f...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(63): App\Core\Database::run('SELECT t.*, u.f...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(25): App\Core\Database::fetchAll('SELECT t.*, u.f...')
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->index(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:44:35 Asia/Kolkata] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 't') . '
+             ORDER BY t.year DESC, t.month DESC' at line 3
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT t.*, u.f...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(63): App\Core\Database::run('SELECT t.*, u.f...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(25): App\Core\Database::fetchAll('SELECT t.*, u.f...')
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->index(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(377): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:45:35 Asia/Kolkata] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 't') . '
+             ORDER BY t.year DESC, t.month DESC' at line 3
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT t.*, u.f...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(63): App\Core\Database::run('SELECT t.*, u.f...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(25): App\Core\Database::fetchAll('SELECT t.*, u.f...')
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->index(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(389): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 11:46:14 Asia/Kolkata] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 't') . '
+             ORDER BY t.year DESC, t.month DESC' at line 3
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT t.*, u.f...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(63): App\Core\Database::run('SELECT t.*, u.f...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\MonthlyTargetController.php(25): App\Core\Database::fetchAll('SELECT t.*, u.f...')
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\MonthlyTargetController->index(Object(App\Core\Request))
+#4 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(389): App\Core\Router->dispatch(Object(App\Core\Request))
+#5 {main}
+[01-Oct-2026 17:06:32 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-34edab4beb8sm375201eec.14 - gsmtp
+[01-Oct-2026 17:06:39 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-34e7f6b2123sm3139593eec.3 - gsmtp
+[01-Oct-2026 17:06:42 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-34db37507a7sm7049994eec.13 - gsmtp
+[01-Oct-2026 17:08:49 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-14df40e53dcsm6630701c88.12 - gsmtp
+[01-Oct-2026 18:19:06 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-34edab4beb8sm978237eec.14 - gsmtp
+[01-Oct-2026 18:19:09 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-14df47ce61esm9914419c88.15 - gsmtp
+[01-Oct-2026 18:19:12 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-34db491fae1sm7750713eec.24 - gsmtp
+[01-Oct-2026 19:21:52 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-34ec65ad6ebsm4413086eec.30 - gsmtp
+[06-Oct-2026 11:18:40 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-15d85781d49sm4176476c88.16 - gsmtp
+[06-Oct-2026 11:32:08 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-35146a4fde1sm4132342eec.16 - gsmtp
+[06-Oct-2026 11:34:00 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-35146a5a0fasm4432612eec.17 - gsmtp
+[06-Oct-2026 11:36:50 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-15d84ec510dsm5551230c88.13 - gsmtp
+[06-Oct-2026 11:40:38 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-15f6d21b0d4sm489858c88.18 - gsmtp
+[06-Oct-2026 11:43:16 Asia/Kolkata] Mailer SMTP error: SMTP expected 235, got: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-351468b28b9sm5633356eec.1 - gsmtp
+[13-Oct-2026 16:06:53 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:07:23 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:07:33 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:08:01 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:08:01 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:08:22 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:08:23 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:08:53 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:09:23 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:09:37 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:09:37 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}
+[13-Oct-2026 16:10:08 Asia/Kolkata] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'geoattend_pro.payroll_overrides' doesn't exist
+#0 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(50): PDO->prepare('SELECT salary_o...')
+#1 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Database.php(57): App\Core\Database::run('SELECT salary_o...', Array)
+#2 D:\xampp\htdocs\GeoAttendPro\backend\src\Services\PayrollService.php(134): App\Core\Database::fetch('SELECT salary_o...', Array)
+#3 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(67): App\Services\PayrollService::forEmployee(Array, 2026, 10)
+#4 [internal function]: App\Controllers\PayrollController::App\Controllers\{closure}(Array)
+#5 D:\xampp\htdocs\GeoAttendPro\backend\src\Controllers\PayrollController.php(66): array_map(Object(Closure), Array)
+#6 D:\xampp\htdocs\GeoAttendPro\backend\src\Core\Router.php(60): App\Controllers\PayrollController->index(Object(App\Core\Request))
+#7 D:\xampp\htdocs\GeoAttendPro\backend\public\index.php(430): App\Core\Router->dispatch(Object(App\Core\Request))
+#8 {main}

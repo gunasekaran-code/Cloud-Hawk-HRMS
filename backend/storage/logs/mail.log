@@ -1,0 +1,131 @@
+[2026-06-18 17:31:02] TO: john@geoattend.test | SUBJECT: Reset your GeoAttend Pro password
+Click to reset your password (valid 60 min):http://localhost:5173/reset-password?token=7dd83af43cbebe2e6e9c45b4f96e562ba23a46fb181ede819553bd7acefd49ff&email=john%40geoattend.test
+------------------------------------------------------------
+[2026-06-18 17:44:35] TO: john@geoattend.test | SUBJECT: Your GeoAttend Pro password reset OTP
+
+                GeoAttend Pro — Password Reset
+                Use this One-Time Password (OTP) to reset your password:
+                693279
+                This OTP is valid for 10 minutes. If you did not request this, ignore this email.
+------------------------------------------------------------
+[2026-06-18 17:51:20] TO: coding.anantha@gmail.com | SUBJECT: Your GeoAttend Pro password reset OTP
+
+                GeoAttend Pro — Password Reset
+                Use this One-Time Password (OTP) to reset your password:
+                672082
+                This OTP is valid for 10 minutes. If you did not request this, ignore this email.
+------------------------------------------------------------
+[2026-06-18 17:52:21] TO: coding.anantha@gmail.com | SUBJECT: Your GeoAttend Pro password reset OTP
+
+                GeoAttend Pro — Password Reset
+                Use this One-Time Password (OTP) to reset your password:
+                459606
+                This OTP is valid for 10 minutes. If you did not request this, ignore this email.
+------------------------------------------------------------
+[2026-09-25 15:00:14] TO: hr@geoattend.test | SUBJECT: Request rejected
+Your change request was rejected: Remove holiday 'test' (2026-09-25)
+------------------------------------------------------------
+[2026-09-25 15:00:20] TO: hr@geoattend.test | SUBJECT: Request approved
+Your change request was approved & applied: Remove holiday 'test' (2026-09-25)
+------------------------------------------------------------
+[2026-09-26 18:06:37] TO: hr@geoattend.test | SUBJECT: Request approved
+Your change request was approved & applied: Change holiday 'Gandhi Jayathi' (2026-10-02) to 'Gandhi Jayathi' on 2026-10-02
+------------------------------------------------------------
+[2026-10-01 17:06:32] TO: superadmin@geoattend.test | SUBJECT: Plan payment: Test tech — Monthly (₹999.00)
+
+            New plan payment to verify
+            CompanyTest tech (TT2)PlanMonthlyAmount₹999.00Paid bytesttechPhone7896532014Transaction ID15456152156152156Note—
+            Payment screenshot: openApprove or reject it in Subscription → Subscribers.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 17:06:39] TO: cloudhawk001@gmail.com | SUBJECT: Plan payment: Test tech — Monthly (₹999.00)
+
+            New plan payment to verify
+            CompanyTest tech (TT2)PlanMonthlyAmount₹999.00Paid bytesttechPhone7896532014Transaction ID15456152156152156Note—
+            Payment screenshot: openApprove or reject it in Subscription → Subscribers.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 17:06:42] TO: testech@gmail.com | SUBJECT: We received your payment — Monthly plan
+
+            Payment received — under verification
+            CompanyTest techPlanMonthlyAmount₹999.00Transaction ID15456152156152156
+            Your plan is activated as soon as the CloudHawk team verifies the payment. You will get an email then.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 17:08:49] TO: testech@gmail.com | SUBJECT: Your Monthly plan is active
+
+            Payment approved — plan activated
+            CompanyTest techPlanMonthlyLicence keyGAP-B328-0C74-1A58-78F1Valid until31 Oct 2026
+            Thank you! You can keep using CloudHawk without interruption.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 18:19:06] TO: superadmin@geoattend.test | SUBJECT: Plan payment: Test tech — Monthly (₹999.00)
+
+            New plan payment to verify
+            Paid bytesttechPayer phone7896532014Submitted bytesttech · testech@gmail.comCompanyTest tech (TT2)Company phone7896532014PlanMonthly · 30 daysAmount₹999.00Transaction ID545645644561Paid on01 Oct 2026, 06:19 PMCurrent licenceMonthly · ends 01 Oct 2026Noteghjfgfhjghjf
+            View payment screenshotApprove or reject it in Subscription → Subscribers.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 18:19:09] TO: cloudhawk001@gmail.com | SUBJECT: Plan payment: Test tech — Monthly (₹999.00)
+
+            New plan payment to verify
+            Paid bytesttechPayer phone7896532014Submitted bytesttech · testech@gmail.comCompanyTest tech (TT2)Company phone7896532014PlanMonthly · 30 daysAmount₹999.00Transaction ID545645644561Paid on01 Oct 2026, 06:19 PMCurrent licenceMonthly · ends 01 Oct 2026Noteghjfgfhjghjf
+            View payment screenshotApprove or reject it in Subscription → Subscribers.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 18:19:12] TO: testech@gmail.com | SUBJECT: We received your payment — Monthly plan
+
+            Payment received — under verification
+            CompanyTest techPlanMonthlyAmount₹999.00Transaction ID545645644561
+            Your plan is activated as soon as the CloudHawk team verifies the payment. You will get an email then.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-01 19:21:52] TO: testech@gmail.com | SUBJECT: Monthly plan payment was rejected
+
+            Payment rejected
+            PlanMonthlyTransaction ID545645644561Reasonworng
+            The plan was not activated. Please check the payment and submit it again, or reply to this email.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-06 11:18:40] TO: cloudhawk001@gmail.com | SUBJECT: CloudHawk test email
+
+            Test email
+            Sent tocloudhawk001@gmail.comSent at06 Oct 2026, 11:18 AM
+            If you can read this, payment alerts will reach this inbox.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-06 11:32:08] TO: cloudhawk001@gmail.com | SUBJECT: CloudHawk test email
+
+            Test email
+            Sent tocloudhawk001@gmail.comSent at06 Oct 2026, 11:32 AM
+            If you can read this, payment alerts will reach this inbox.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-06 11:34:00] TO: cloudhawk001@gmail.com | SUBJECT: CloudHawk test email
+
+            Test email
+            Sent tocloudhawk001@gmail.comSent at06 Oct 2026, 11:33 AM
+            If you can read this, payment alerts will reach this inbox.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-06 11:36:50] TO: cloudhawk001@gmail.com | SUBJECT: CloudHawk test email
+
+            Test email
+            Sent tocloudhawk001@gmail.comSent at06 Oct 2026, 11:36 AM
+            If you can read this, payment alerts will reach this inbox.
+            CloudHawk · GeoAttend Pro
+------------------------------------------------------------
+[2026-10-06 11:40:38] TO: coding.anantha@gmail.com | SUBJECT: Your GeoAttend Pro password reset OTP
+
+                GeoAttend Pro — Password Reset
+                Use this One-Time Password (OTP) to reset your password:
+                136144
+                This OTP is valid for 10 minutes. If you did not request this, ignore this email.
+------------------------------------------------------------
+[2026-10-06 11:43:16] TO: coding.anantha@gmail.com | SUBJECT: Your GeoAttend Pro password reset OTP
+
+                GeoAttend Pro — Password Reset
+                Use this One-Time Password (OTP) to reset your password:
+                722402
+                This OTP is valid for 10 minutes. If you did not request this, ignore this email.
+------------------------------------------------------------

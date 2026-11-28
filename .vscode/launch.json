@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Web (Chrome, no CORS - testing only)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "frontend",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "args": ["--web-browser-flag", "--disable-web-security"]
+    },
+    {
+      "name": "Flutter Web (Chrome) - update dialog preview",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "frontend",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "args": [
+        "--web-port", "4200",
+        "--web-browser-flag", "--disable-web-security",
+        "--dart-define=APP_STATUS=update"
+      ]
+    },
+    {
+      "name": "Flutter (phone / emulator)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "frontend",
+      "program": "lib/main.dart"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Nothing under backend/ is meant to be fetched over HTTP except public/ (the
+# API front controller + uploads). This keeps .env, .env.production, config/,
+# src/, database/ and storage/logs private even when backend/ sits inside the
+# web root (as it does on cloudgroups.in and in XAMPP).
+Require all denied

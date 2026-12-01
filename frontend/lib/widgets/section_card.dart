@@ -87,17 +87,19 @@ class SectionHeader extends StatelessWidget {
         TextSpan(
           text: title,
           style: TextStyle(
-            fontSize: 16.5,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(16.5),
             fontWeight: FontWeight.w700,
             letterSpacing: -0.2,
             color: context.textStrong,
           ),
         ),
         if (isRequired)
-          const TextSpan(
+          TextSpan(
             text: ' *',
             style: TextStyle(
-              fontSize: 16.5,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(16.5),
               fontWeight: FontWeight.w700,
               color: AppColors.gold600,
             ),

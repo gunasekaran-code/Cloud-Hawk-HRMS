@@ -870,8 +870,9 @@ class _MarkAttendanceScreenState extends State<MarkAttendanceScreen> {
                   ),
             label: Text(
               checkIn ? 'Check In' : 'Check Out',
-              style: const TextStyle(
-                fontSize: 18,
+              style: TextStyle(
+                fontFamily: AppTypography.heading,
+                fontSize: context.typography.headingSize(18),
                 fontWeight: FontWeight.w700,
                 letterSpacing: -0.2,
               ),
@@ -1000,7 +1001,8 @@ class _PageTitle extends StatelessWidget {
         Text(
           title,
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,
@@ -1110,6 +1112,7 @@ class _ReadinessSteps extends StatelessWidget {
                       ? 'All set — you can ${checkIn ? 'check in' : 'check out'}'
                       : 'Before you ${checkIn ? 'check in' : 'check out'}',
                   style: TextStyle(
+                    fontFamily: AppTypography.heading,
                     fontSize: 15.5,
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.2,
@@ -1305,6 +1308,7 @@ class _StepText extends StatelessWidget {
           step.label,
           textAlign: center ? TextAlign.center : TextAlign.start,
           style: TextStyle(
+            fontFamily: AppTypography.heading,
             fontSize: 14,
             fontWeight: FontWeight.w800,
             color: step.met || current ? context.textStrong : context.textBody,
@@ -2295,16 +2299,18 @@ class _WorkSummaryCard extends StatelessWidget {
               TextSpan(
                 text: 'Work Summary',
                 style: TextStyle(
-                  fontSize: 16.5,
+                  fontFamily: AppTypography.heading,
+                  fontSize: context.typography.headingSize(16.5),
                   fontWeight: FontWeight.w700,
                   letterSpacing: -0.2,
                   color: context.textStrong,
                 ),
               ),
-              const TextSpan(
+              TextSpan(
                 text: ' *',
                 style: TextStyle(
-                  fontSize: 16.5,
+                  fontFamily: AppTypography.heading,
+                  fontSize: context.typography.headingSize(16.5),
                   fontWeight: FontWeight.w700,
                   color: AppColors.gold600,
                 ),

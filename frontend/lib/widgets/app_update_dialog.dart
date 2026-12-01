@@ -430,6 +430,7 @@ class _Body extends StatelessWidget {
                 AppUpdateDialog.title,
                 textAlign: TextAlign.center,
                 style: TextStyle(
+                  fontFamily: AppTypography.heading,
                   fontSize: spec.title,
                   height: 1.2,
                   fontWeight: FontWeight.w800,

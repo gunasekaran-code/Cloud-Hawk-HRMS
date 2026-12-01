@@ -118,9 +118,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
 
   @override
   Widget build(BuildContext context) {
-    // Reads like a native iPhone screen on iOS/macOS — San Francisco instead
-    // of the app's usual brand font. No-op on every other platform.
-    return AppTheme.withAppleFont(context, _buildScaffold(context));
+    return _buildScaffold(context);
   }
 
   Widget _buildScaffold(BuildContext context) {
@@ -300,11 +298,12 @@ Center(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Text(
+          Text(
             'Reset Password',
             textAlign: TextAlign.center,
             style: TextStyle(
-              fontSize: 24,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(24),
               fontWeight: FontWeight.w700,
               color: AppColors.kTextDark,
               letterSpacing: -0.5,
@@ -427,11 +426,12 @@ Center(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Text(
+          Text(
             'New Password',
             textAlign: TextAlign.center,
             style: TextStyle(
-              fontSize: 24,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(24),
               fontWeight: FontWeight.w700,
               color: AppColors.kTextDark,
               letterSpacing: -0.5,

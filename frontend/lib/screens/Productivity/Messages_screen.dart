@@ -285,7 +285,8 @@ class _MessagesScreenState extends State<MessagesScreen> {
         Text(
           'Messages',
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,
@@ -352,7 +353,8 @@ class _MessagesScreenState extends State<MessagesScreen> {
                 Text(
                   'Chats',
                   style: TextStyle(
-                    fontSize: 17,
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(17),
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.2,
                     color: context.textStrong,
@@ -602,7 +604,8 @@ class _MessagesScreenState extends State<MessagesScreen> {
             Text(
               'Your messages',
               style: TextStyle(
-                  fontSize: 19,
+                  fontFamily: AppTypography.heading,
+                  fontSize: context.typography.headingSize(19),
                   fontWeight: FontWeight.w800,
                   color: context.textStrong),
             ),
@@ -1042,7 +1045,8 @@ class _ChatViewState extends State<_ChatView> {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
-                    fontSize: 16.5,
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(16.5),
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.2,
                     color: context.textStrong,
@@ -1540,7 +1544,8 @@ class _ChatViewState extends State<_ChatView> {
                 child: Text(
                   _contact.isGroup ? 'Group info' : 'Contact info',
                   style: TextStyle(
-                      fontSize: 16.5,
+                      fontFamily: AppTypography.heading,
+                      fontSize: context.typography.headingSize(16.5),
                       fontWeight: FontWeight.w800,
                       color: context.textStrong),
                 ),
@@ -1616,7 +1621,8 @@ class _ChatInfo extends StatelessWidget {
           avatar.name,
           textAlign: TextAlign.center,
           style: TextStyle(
-              fontSize: 21,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(21),
               fontWeight: FontWeight.w800,
               letterSpacing: -0.3,
               color: context.textStrong),

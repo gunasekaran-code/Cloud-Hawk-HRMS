@@ -137,6 +137,7 @@ class MonthCalendar extends StatelessWidget {
               child: Text(
                 '${day.day}',
                 style: TextStyle(
+                  fontFamily: AppTypography.heading,
                   fontSize: 14,
                   fontWeight:
                       isToday || isHighlighted ? FontWeight.w800 : FontWeight.w500,

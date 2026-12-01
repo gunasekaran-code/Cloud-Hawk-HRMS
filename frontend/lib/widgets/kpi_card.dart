@@ -309,6 +309,7 @@ class _KpiCardState extends State<KpiCard> {
                               widget.value,
                               maxLines: 1,
                               style: TextStyle(
+                                fontFamily: AppTypography.heading,
                                 fontSize: valueSize,
                                 height: 1.15,
                                 fontWeight: FontWeight.w800,
@@ -415,7 +416,8 @@ class _KpiCardState extends State<KpiCard> {
                   widget.value,
                   maxLines: 1,
                   style: TextStyle(
-                    fontSize: 26,
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(26),
                     height: 1.1,
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.6,

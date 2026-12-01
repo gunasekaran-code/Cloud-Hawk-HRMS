@@ -380,7 +380,8 @@ class _PickerSheetState extends State<_PickerSheet> {
           child: Text(
             _title,
             style: TextStyle(
-              fontSize: 18,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(18),
               fontWeight: FontWeight.w700,
               color: context.textStrong,
             ),

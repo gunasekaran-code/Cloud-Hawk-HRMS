@@ -157,11 +157,15 @@ class LetterPage {
   static const double marginTop = 40;
   static const double marginBottom = 64;
 
-  /// Tinos is drawn to Times New Roman's metrics; see pubspec.yaml.
-  static const String fontFamily = 'Tinos';
-  static const String regularAsset = 'assets/fonts/Tinos-Regular.ttf';
-  static const String boldAsset = 'assets/fonts/Tinos-Bold.ttf';
-  static const String italicAsset = 'assets/fonts/Tinos-Italic.ttf';
+  /// Inter, the app's text font (see typography.dart and pubspec.yaml).
+  /// There is no italic file: the PDF sets italic text upright.
+  static const String fontFamily = 'Inter';
+  static const String regularAsset = 'assets/fonts/Inter-Regular.ttf';
+  static const String boldAsset = 'assets/fonts/Inter-Bold.ttf';
+  static const String italicAsset = regularAsset;
+
+  /// Inter's own line height as a multiple of the font size.
+  static const double fontLineHeight = 1.21;
 
   static const double bodySize = 11.5;
 
@@ -326,8 +330,8 @@ class LetterBlock {
 /// letters as text and has no PDF endpoint.
 ///
 /// Letterhead with logo and contact details, a blue rule, the subject in
-/// spaced capitals over a gold bar, then the letter in Times-style serif
-/// (Tinos) at 12 pt with 1.5 spacing, one-inch margins and indented,
+/// spaced capitals over a gold bar, then the letter in Inter (the app's
+/// text font) with 1.45 spacing, one-inch margins and indented,
 /// justified paragraphs, and a "For … / Authorized Signatory" sign-off;
 /// blue and gold ribbons in the top-right corner and along the bottom edge.
 /// Letters not yet approved carry a diagonal DRAFT (or REJECTED) watermark.
@@ -344,9 +348,10 @@ class HrLetterPdf {
   static const PdfColor _rule = PdfColor.fromInt(LetterPage.rule);
   static const PdfColor _shade = PdfColor.fromInt(LetterPage.shade);
 
-  /// Extra space between lines on top of Tinos's own line height
-  /// (1.107 × size), making 1.5 spacing like the preview.
-  static double _gap(double size) => size * (LetterPage.lineHeight - 1.107);
+  /// Extra space between lines on top of Inter's own line height, making
+  /// the same spacing as the preview.
+  static double _gap(double size) =>
+      size * (LetterPage.lineHeight - LetterPage.fontLineHeight);
 
   static Future<Uint8List> generate(HrLetter letter, {String? companyName}) async {
     final head = LetterLetterhead.forCompany(companyName);
@@ -356,15 +361,14 @@ class HrLetterPdf {
       _logo(head.logoAsset),
       _signatureImage(letter),
     ).wait;
-    // Tinos has no rupee sign; without the downloaded fallback, spell it.
-    String text(String s) => extras.rupee == null ? s.replaceAll('₹', 'Rs.') : s;
+    // Inter has the rupee sign, so amounts print as written.
+    String text(String s) => s;
 
     final theme = pw.ThemeData.withFont(
       base: fonts.regular,
       bold: fonts.bold,
       italic: fonts.italic,
       icons: extras.icons,
-      fontFallback: [if (extras.rupee != null) extras.rupee!],
     );
 
     final watermark = switch (letter.status) {
@@ -814,7 +818,7 @@ class HrLetterPdf {
 
   static _LetterFonts? _fontCache;
 
-  /// Tinos, bundled with the app, so the letter is set the same offline.
+  /// Inter, bundled with the app, so the letter is set the same offline.
   static Future<_LetterFonts> _fonts() async {
     return _fontCache ??= await () async {
       final (regular, bold, italic) = await (
@@ -826,9 +830,9 @@ class HrLetterPdf {
     }();
   }
 
-  /// Downloaded extras: a serif with the rupee sign, and Material icons for
-  /// the letterhead. Offline, the PDF spells "Rs." and drops the icons.
-  static Future<({pw.Font? rupee, pw.Font? icons})> _extras() async {
+  /// Downloaded extra: Material icons for the letterhead. Offline, the PDF
+  /// leaves the icons out.
+  static Future<({pw.Font? icons})> _extras() async {
     const limit = Duration(seconds: 8);
     Future<pw.Font?> get(Future<pw.Font> Function() load) async {
       try {
@@ -840,11 +844,7 @@ class HrLetterPdf {
       }
     }
 
-    final (rupee, icons) = await (
-      get(PdfGoogleFonts.notoSerifRegular),
-      get(PdfGoogleFonts.materialIcons),
-    ).wait;
-    return (rupee: rupee, icons: icons);
+    return (icons: await get(PdfGoogleFonts.materialIcons));
   }
 
   static Uint8List? _logoCache;

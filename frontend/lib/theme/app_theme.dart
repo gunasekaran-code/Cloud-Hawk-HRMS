@@ -1,6 +1,8 @@
-import 'dart:io' show Platform;
-import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
+
+import 'typography.dart';
+
+export 'typography.dart';
 
 /// Cloud Hawk HRMS design tokens — Cloud Hawk palette.
 /// Gold-on-blue fintech identity: metallic gold accent, rich blue ink.
@@ -129,30 +131,9 @@ extension AppPalette on BuildContext {
 class AppTheme {
   AppTheme._();
 
-  static const String fontFamily = 'PlusJakartaSans';
-  static const List<String> fontFamilyFallback = ['Inter', 'system-ui'];
-
-  static const String monoFontFamily = 'RobotoMono';
-  static const List<String> monoFontFamilyFallback = ['SFMono-Regular', 'monospace'];
-
-  static const String appleTextFontFamily = '.SF Pro Text';
-  static const String appleDisplayFontFamily = '.SF Pro Display';
-
-  static bool get isApplePlatform =>
-      !kIsWeb && (Platform.isIOS || Platform.isMacOS);
-
-  static Widget withAppleFont(BuildContext context, Widget child) {
-    if (!isApplePlatform) return child;
-    final theme = Theme.of(context);
-    return Theme(
-      data: theme.copyWith(
-        textTheme: theme.textTheme.apply(fontFamily: appleTextFontFamily),
-        primaryTextTheme:
-            theme.primaryTextTheme.apply(fontFamily: appleTextFontFamily),
-      ),
-      child: child,
-    );
-  }
+  /// Base font for all text (Inter); headings use Plus Jakarta Sans. See
+  /// [AppTypography] in typography.dart.
+  static const String fontFamily = AppTypography.body;
 
   static ThemeData get light {
     return ThemeData(
@@ -174,11 +155,14 @@ class AppTheme {
         surfaceTintColor: Colors.transparent,
         iconTheme: IconThemeData(color: AppColors.kTextDark),
       ),
-      textTheme: const TextTheme(
-        bodyLarge: TextStyle(color: AppColors.kTextDark),
-        bodyMedium: TextStyle(color: AppColors.kTextDark),
-        bodySmall: TextStyle(color: AppColors.kTextMuted),
-      ).apply(fontFamily: fontFamily),
+      // Inter for text, Plus Jakarta Sans for headings; phone sizes here,
+      // resized per screen by AppTypography.responsive.
+      textTheme: AppTypography.textTheme().apply(
+        bodyColor: AppColors.kTextDark,
+        displayColor: AppColors.kTextDark,
+      ).copyWith(
+        bodySmall: AppTypography.textTheme().bodySmall!.copyWith(color: AppColors.kTextMuted),
+      ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColors.kGold,
@@ -258,11 +242,14 @@ class AppTheme {
         surfaceTintColor: Colors.transparent,
         iconTheme: IconThemeData(color: AppColors.kTextOnDark),
       ),
-      textTheme: const TextTheme(
-        bodyLarge: TextStyle(color: AppColors.kTextOnDark),
-        bodyMedium: TextStyle(color: AppColors.kTextOnDark),
-        bodySmall: TextStyle(color: AppColors.kTextOnDarkMuted),
-      ).apply(fontFamily: fontFamily),
+      // Inter for text, Plus Jakarta Sans for headings; phone sizes here,
+      // resized per screen by AppTypography.responsive.
+      textTheme: AppTypography.textTheme().apply(
+        bodyColor: AppColors.kTextOnDark,
+        displayColor: AppColors.kTextOnDark,
+      ).copyWith(
+        bodySmall: AppTypography.textTheme().bodySmall!.copyWith(color: AppColors.kTextOnDarkMuted),
+      ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColors.kGold,

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../../routes/app_routes.dart';
 import '../../services/auth_service.dart';
-import '../../theme/app_theme.dart';
 import '../../utils/responsive.dart';
 import 'auth_layout.dart';
 
@@ -78,14 +77,11 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return AppTheme.withAppleFont(
-      context,
-      AuthLayout(
+    return AuthLayout(
         // Wide enough on tablet / web for the paired fields to sit side by side.
         cardMaxWidth: 600,
         child: _buildForm(context),
-      ),
-    );
+      );
   }
 
   Widget _buildForm(BuildContext context) {

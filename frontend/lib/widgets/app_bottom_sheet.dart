@@ -175,7 +175,8 @@ class AppBottomSheetFrame extends StatelessWidget {
                   Text(
                     title!,
                     style: TextStyle(
-                      fontSize: 18,
+                      fontFamily: AppTypography.heading,
+                      fontSize: context.typography.headingSize(18),
                       fontWeight: FontWeight.w800,
                       letterSpacing: -0.3,
                       color: context.textStrong,

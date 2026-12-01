@@ -52,8 +52,9 @@ class StatCard extends StatelessWidget {
                       child: Text(
                         value,
                         maxLines: 1,
-                        style: const TextStyle(
-                          fontSize: 26, // Adjusted slightly to fit larger text like currency smoothly
+                        style: TextStyle(
+                          fontFamily: AppTypography.heading,
+                          fontSize: context.typography.headingSize(26), // Adjusted slightly to fit larger text like currency smoothly
                           fontWeight: FontWeight.bold,
                           color: AppColors.ink800,
                         ),

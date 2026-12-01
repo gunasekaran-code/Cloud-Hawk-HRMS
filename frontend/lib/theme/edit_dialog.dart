@@ -127,8 +127,9 @@ class _EditDialogContentState extends State<_EditDialogContent> {
               children: [
                 Text(
                   widget.title,
-                  style: const TextStyle(
-                    fontSize: 20,
+                  style: TextStyle(
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(20),
                     fontWeight: FontWeight.bold,
                     color: AppColors.kTextDark,
                   ),

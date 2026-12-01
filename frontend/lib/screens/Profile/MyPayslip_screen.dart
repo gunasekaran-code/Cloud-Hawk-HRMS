@@ -257,7 +257,8 @@ class _MyPayslipScreenState extends State<MyPayslipScreen> {
         Text(
           'My Payslip',
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,
@@ -371,7 +372,8 @@ class _MyPayslipScreenState extends State<MyPayslipScreen> {
         Text(
           'Payslip · $monthStr',
           style: TextStyle(
-              fontSize: 18,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(18),
               fontWeight: FontWeight.w800,
               color: context.textStrong),
         ),
@@ -653,6 +655,7 @@ class _MyPayslipScreenState extends State<MyPayslipScreen> {
           child: Text(
             label,
             style: TextStyle(
+              fontFamily: AppTypography.heading,
               fontSize: size,
               fontWeight: total ? FontWeight.w700 : FontWeight.w500,
               color: total ? context.textStrong : context.textBody,
@@ -663,6 +666,7 @@ class _MyPayslipScreenState extends State<MyPayslipScreen> {
         Text(
           amount,
           style: TextStyle(
+            fontFamily: AppTypography.heading,
             fontSize: size,
             fontWeight: total ? FontWeight.w800 : FontWeight.w600,
             color: amountColor ?? context.textStrong,
@@ -785,7 +789,8 @@ class _MyPayslipScreenState extends State<MyPayslipScreen> {
         Text(
           'Net Pay',
           style: TextStyle(
-              fontSize: 16,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(16),
               fontWeight: FontWeight.w800,
               color: context.textStrong),
         ),
@@ -802,6 +807,7 @@ class _MyPayslipScreenState extends State<MyPayslipScreen> {
     final amount = Text(
       formatRupees(payslip.netPay),
       style: TextStyle(
+        fontFamily: AppTypography.heading,
         fontSize: responsiveValue<double>(context,
             mobile: 24, tablet: 26, desktop: 28),
         fontWeight: FontWeight.w800,

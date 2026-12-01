@@ -175,7 +175,8 @@ class _NoticeCard extends StatelessWidget {
               TextSpan(text: notice.title),
             ]),
             style: TextStyle(
-              fontSize: 17,
+              fontFamily: AppTypography.heading,
+              fontSize: context.typography.headingSize(17),
               fontWeight: FontWeight.w800,
               letterSpacing: -0.2,
               color: context.textStrong,
@@ -282,7 +283,8 @@ class _PageTitle extends StatelessWidget {
         Text(
           title,
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,

@@ -183,7 +183,8 @@ class _DialogCard extends StatelessWidget {
                             : Text(
                                 title!,
                                 style: TextStyle(
-                                  fontSize: 19,
+                                  fontFamily: AppTypography.heading,
+                                  fontSize: context.typography.headingSize(19),
                                   height: 1.25,
                                   fontWeight: FontWeight.w800,
                                   letterSpacing: -0.2,

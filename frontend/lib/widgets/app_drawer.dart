@@ -310,9 +310,10 @@ class _AppDrawerState extends State<AppDrawer> {
                     child: Text(
                       AppLocalizations.of(context).appTitle,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
+                      style: TextStyle(
+                        fontFamily: AppTypography.heading,
                         fontWeight: FontWeight.w800,
-                        fontSize: 17,
+                        fontSize: context.typography.headingSize(17),
                         letterSpacing: -0.4,
                         color: AppColors.kTextOnDark,
                       ),

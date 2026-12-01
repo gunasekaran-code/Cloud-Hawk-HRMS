@@ -110,7 +110,7 @@ class _VerificationScreenState extends State<VerificationScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return AppTheme.withAppleFont(context, _buildScaffold(context));
+    return _buildScaffold(context);
   }
 
   Widget _buildScaffold(BuildContext context) {
@@ -187,11 +187,12 @@ class _VerificationScreenState extends State<VerificationScreen> {
                             const SizedBox(height: 24),
 
                             // Header
-                            const Text(
+                            Text(
                               'Check your email',
                               textAlign: TextAlign.center,
                               style: TextStyle(
-                                fontSize: 26,
+                                fontFamily: AppTypography.heading,
+                                fontSize: context.typography.headingSize(26),
                                 fontWeight: FontWeight.w700,
                                 color: AppColors.kTextDark,
                                 letterSpacing: -0.5,
@@ -256,8 +257,9 @@ class _VerificationScreenState extends State<VerificationScreen> {
                               inputFormatters: [
                                 FilteringTextInputFormatter.digitsOnly,
                               ],
-                              style: const TextStyle(
-                                fontSize: 24, // Larger font for OTP
+                              style: TextStyle(
+                                fontFamily: AppTypography.heading,
+                                fontSize: context.typography.headingSize(24), // Larger font for OTP
                                 color: AppColors.kTextDark,
                                 fontWeight: FontWeight.w700,
                                 letterSpacing: 8.0, // Spaces out the digits

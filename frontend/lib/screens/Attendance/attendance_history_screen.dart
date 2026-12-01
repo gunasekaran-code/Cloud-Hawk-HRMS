@@ -192,7 +192,8 @@ class _AttendanceHistoryScreenState extends State<AttendanceHistoryScreen> {
               Text(
                 'Attendance History',
                 style: TextStyle(
-                  fontSize: 24,
+                  fontFamily: AppTypography.heading,
+                  fontSize: context.typography.headingSize(24),
                   fontWeight: FontWeight.w800,
                   letterSpacing: -0.4,
                   color: context.textStrong,

@@ -298,7 +298,8 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              fontSize: 16,
+                              fontFamily: AppTypography.heading,
+                              fontSize: context.typography.headingSize(16),
                               fontWeight: FontWeight.w800,
                               color: dialogContext.textStrong,
                             ),
@@ -407,6 +408,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
+                          fontFamily: AppTypography.heading,
                           fontSize: 14.5,
                           fontWeight: FontWeight.w800,
                           color: context.textStrong,
@@ -475,9 +477,10 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
             : Text(
                 _headerTitle,
                 style: TextStyle(
+                  fontFamily: AppTypography.heading,
                   color: scheme.onSurface,
                   fontWeight: FontWeight.bold,
-                  fontSize: 18,
+                  fontSize: context.typography.headingSize(18),
                 ),
               ),
         leadingWidth: hasDrawer ? 62 : null,
@@ -892,7 +895,7 @@ class _NotificationsPanel extends StatelessWidget {
                   'Notifications',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: context.textStrong),
+                  style: TextStyle(fontFamily: AppTypography.heading, fontSize: context.typography.headingSize(16), fontWeight: FontWeight.w800, color: context.textStrong),
                 ),
                 const SizedBox(height: 3),
                 Text(
@@ -1003,6 +1006,7 @@ class _NotificationTile extends StatelessWidget {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
+                                fontFamily: AppTypography.heading,
                                 fontSize: 14.5,
                                 fontWeight: unread ? FontWeight.w800 : FontWeight.w600,
                                 color: context.textStrong,

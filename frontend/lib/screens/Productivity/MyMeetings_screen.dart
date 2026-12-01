@@ -336,7 +336,7 @@ class _MyMeetingsScreenState extends State<MyMeetingsScreen> {
       children: [
         Text(
           'My Meetings',
-          style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, letterSpacing: -0.4, color: context.textStrong),
+          style: TextStyle(fontFamily: AppTypography.heading, fontSize: context.typography.headingSize(24), fontWeight: FontWeight.w800, letterSpacing: -0.4, color: context.textStrong),
         ),
         const SizedBox(height: 2),
         Text(

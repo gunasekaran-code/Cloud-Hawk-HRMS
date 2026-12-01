@@ -303,6 +303,7 @@ class IosWidgetValue extends StatelessWidget {
         value,
         maxLines: 1,
         style: TextStyle(
+          fontFamily: AppTypography.heading,
           fontSize: size,
           height: 1.05,
           fontWeight: FontWeight.w800,

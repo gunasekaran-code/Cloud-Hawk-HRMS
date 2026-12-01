@@ -431,6 +431,7 @@ class MetricBlock extends StatelessWidget {
             value,
             maxLines: 1,
             style: TextStyle(
+              fontFamily: AppTypography.heading,
               fontSize: valueSize,
               fontWeight: FontWeight.w800,
               letterSpacing: -0.3,
@@ -866,6 +867,7 @@ class DashboardHero extends StatelessWidget {
           ? '${_scene.greeting},\n$firstName 👋'
           : '${_scene.greeting}, $firstName 👋',
       style: TextStyle(
+        fontFamily: AppTypography.heading,
         fontSize: titleSize,
         height: 1.15,
         fontWeight: FontWeight.w800,
@@ -1077,6 +1079,7 @@ class DashboardHero extends StatelessWidget {
                       Text(
                         label,
                         style: TextStyle(
+                          fontFamily: AppTypography.heading,
                           fontSize: compact ? 15.5 : 17.5,
                           fontWeight: FontWeight.w800,
                           letterSpacing: -0.3,
@@ -1425,7 +1428,8 @@ class AttendanceRingWidget extends StatelessWidget {
                 child: Text(
                   '${(ratio * 100).round()}%',
                   style: TextStyle(
-                    fontSize: 20,
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(20),
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.5,
                     color: context.textStrong,
@@ -1642,8 +1646,9 @@ class WorkingHoursCard extends StatelessWidget {
                   TextSpan(children: [
                     TextSpan(
                       text: formatClock(worked),
-                      style: const TextStyle(
-                        fontSize: 26,
+                      style: TextStyle(
+                        fontFamily: AppTypography.heading,
+                        fontSize: context.typography.headingSize(26),
                         fontWeight: FontWeight.w800,
                         letterSpacing: -0.5,
                         color: AppColors.kSuccess,
@@ -1661,7 +1666,8 @@ class WorkingHoursCard extends StatelessWidget {
                   Text(
                     '${(ratio * 100).toStringAsFixed(1)}%',
                     style: TextStyle(
-                      fontSize: 17,
+                      fontFamily: AppTypography.heading,
+                      fontSize: context.typography.headingSize(17),
                       fontWeight: FontWeight.w800,
                       color: context.textStrong,
                     ),
@@ -1855,6 +1861,7 @@ class MonthSummaryCard extends StatelessWidget {
                   Text(
                     '${data.countWithToday(s)}',
                     style: TextStyle(
+                      fontFamily: AppTypography.heading,
                       fontSize: 14.5,
                       fontWeight: FontWeight.w800,
                       color: context.textStrong,
@@ -2445,7 +2452,8 @@ class LatestNoticeCard extends StatelessWidget {
                 Text(
                   notice.title,
                   style: TextStyle(
-                    fontSize: 16,
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(16),
                     fontWeight: FontWeight.w700,
                     color: context.textStrong,
                   ),

@@ -2,7 +2,7 @@ name: cloudhawk_hrms
 description: Cloud Hawk HRMS — employee attendance, leave and workplace app (Flutter frontend).
 publish_to: 'none'
 
-version: 1.0.1+6
+version: 1.0.1+7
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -68,16 +68,32 @@ flutter:
     - assets/images/banner_night.webp
     - assets/images/rocket.png
 
-  # Tinos: metric-compatible with Times New Roman (Apache 2.0), for HR
-  # letters on screen and in the PDF. Times New Roman itself can't be shipped.
+  # Typography (see lib/theme/typography.dart), both SIL Open Font License:
+  #  - Inter: all text (body, labels, buttons, fields) and HR letters.
+  #  - Plus Jakarta Sans: headings (page, card and dialog titles, KPIs).
   fonts:
-    - family: Tinos
+    - family: Inter
       fonts:
-        - asset: assets/fonts/Tinos-Regular.ttf
-        - asset: assets/fonts/Tinos-Bold.ttf
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
           weight: 700
-        - asset: assets/fonts/Tinos-Italic.ttf
-          style: italic
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-ExtraBold.ttf
+          weight: 800
 
 flutter_launcher_icons:
   android: "launcher_icon"

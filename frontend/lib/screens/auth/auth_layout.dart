@@ -133,15 +133,15 @@ class _BrandPanel extends StatelessWidget {
           colors: [AppColors.ink800, AppColors.ink600],
         ),
       ),
-      child: const Stack(
+      child: Stack(
         children: [
           // Soft decorative circles.
-          Positioned(
+          const Positioned(
             top: -120,
             right: -100,
             child: _Circle(size: 320, alpha: 0.06),
           ),
-          Positioned(
+          const Positioned(
             bottom: -140,
             left: -80,
             child: _Circle(size: 380, alpha: 0.05),
@@ -149,23 +149,24 @@ class _BrandPanel extends StatelessWidget {
           SafeArea(
             right: false,
             child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: 56, vertical: 48),
+              padding: const EdgeInsets.symmetric(horizontal: 56, vertical: 48),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  AuthBrandLogo(size: 64),
-                  Spacer(),
+                  const AuthBrandLogo(size: 64),
+                  const Spacer(),
                   Text(
                     'Cloud Hawk HRMS',
                     style: TextStyle(
-                      fontSize: 34,
+                      fontFamily: AppTypography.heading,
+                      fontSize: context.typography.headingSize(34),
                       fontWeight: FontWeight.w700,
                       color: Colors.white,
                       letterSpacing: -0.5,
                     ),
                   ),
-                  SizedBox(height: 12),
-                  Text(
+                  const SizedBox(height: 12),
+                  const Text(
                     'Attendance, leave, approvals and your whole team — in one place.',
                     style: TextStyle(
                       fontSize: 16,
@@ -173,22 +174,22 @@ class _BrandPanel extends StatelessWidget {
                       color: AppColors.kTextOnDarkMuted,
                     ),
                   ),
-                  SizedBox(height: 36),
-                  _Feature(
+                  const SizedBox(height: 36),
+                  const _Feature(
                     icon: Icons.face_retouching_natural_rounded,
                     text: 'Face & location check-in',
                   ),
-                  SizedBox(height: 16),
-                  _Feature(
+                  const SizedBox(height: 16),
+                  const _Feature(
                     icon: Icons.fact_check_outlined,
                     text: 'Leave, permissions and approvals',
                   ),
-                  SizedBox(height: 16),
-                  _Feature(
+                  const SizedBox(height: 16),
+                  const _Feature(
                     icon: Icons.description_outlined,
                     text: 'Letters, assets and appraisals',
                   ),
-                  Spacer(flex: 2),
+                  const Spacer(flex: 2),
                 ],
               ),
             ),
@@ -300,6 +301,7 @@ class AuthHeader extends StatelessWidget {
           title,
           textAlign: TextAlign.center,
           style: TextStyle(
+            fontFamily: AppTypography.heading,
             fontSize: responsiveValue(context, mobile: 26, tablet: 28, desktop: 30),
             fontWeight: FontWeight.w700,
             color: AppColors.kTextDark,

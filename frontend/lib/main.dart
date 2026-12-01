@@ -122,8 +122,12 @@ class CloudHawkApp extends StatelessWidget {
               navigatorObservers: [AppUpdateService.instance.navigatorObserver],
               // Update download progress / "Restart to install", over every
               // page.
-              builder: (context, child) =>
-                  AppUpdateBanner(child: child ?? const SizedBox.shrink()),
+              // Text sized for the screen (phone / tablet / web), then the
+              // update banner over every page.
+              builder: (context, child) => AppTypography.responsive(
+                context,
+                AppUpdateBanner(child: child ?? const SizedBox.shrink()),
+              ),
               onGenerateTitle: (context) =>
                   AppLocalizations.of(context).appTitle,
               debugShowCheckedModeBanner: false,

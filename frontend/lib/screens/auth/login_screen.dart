@@ -100,15 +100,10 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-    // Login reads like a native iPhone screen on iOS/macOS — San Francisco
-    // instead of the app's usual brand font. No-op on every other platform.
-    return AppTheme.withAppleFont(
-      context,
-      AuthLayout(
+    return AuthLayout(
         cardMaxWidth: 440,
         child: AutofillGroup(child: _buildForm(context)),
-      ),
-    );
+      );
   }
 
   Widget _buildForm(BuildContext context) {

@@ -125,7 +125,8 @@ class _AttendanceCalendarScreenState extends State<AttendanceCalendarScreen> {
         Text(
           'Attendance Calendar',
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,
@@ -642,7 +643,7 @@ class _DayDetailsSheetState extends State<_DayDetailsSheet> {
             const SizedBox(width: 8),
             Text(
               'Meetings',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: context.textStrong),
+              style: TextStyle(fontFamily: AppTypography.heading, fontSize: context.typography.headingSize(18), fontWeight: FontWeight.w700, color: context.textStrong),
             ),
           ],
         ),

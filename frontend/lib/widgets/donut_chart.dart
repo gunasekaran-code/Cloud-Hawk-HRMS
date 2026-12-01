@@ -318,6 +318,7 @@ class _CenterReadout extends StatelessWidget {
                 child: Text(
                   percent,
                   style: TextStyle(
+                    fontFamily: AppTypography.heading,
                     fontSize: big,
                     height: 1.05,
                     fontWeight: FontWeight.w800,

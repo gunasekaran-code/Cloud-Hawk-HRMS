@@ -347,7 +347,7 @@ class _ImageCropScreenState extends State<ImageCropScreen> {
         ),
         title: Text(
           widget.circle ? 'Adjust Photo' : 'Crop Image',
-          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+          style: TextStyle(fontFamily: AppTypography.heading, fontSize: context.typography.headingSize(18), fontWeight: FontWeight.w700),
         ),
         actions: [
           Padding(

@@ -360,7 +360,8 @@ class _LetterCard extends StatelessWidget {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontSize: 16.5,
+                        fontFamily: AppTypography.heading,
+                        fontSize: context.typography.headingSize(16.5),
                         fontWeight: FontWeight.w800,
                         letterSpacing: -0.2,
                         color: context.textStrong,
@@ -714,8 +715,8 @@ class _FilterPill extends StatelessWidget {
 // LETTER PREVIEW
 // ---------------------------------------------------------------------------
 
-/// The letter as an A4 sheet laid out like the PDF — same margins, Times-
-/// style serif (Tinos), indented and justified paragraphs — scaled to fit,
+/// The letter as an A4 sheet laid out like the PDF — same margins, Inter,
+/// indented and justified paragraphs — scaled to fit,
 /// with the PDF download under it.
 class _LetterPreview extends StatelessWidget {
   final HrLetter letter;
@@ -1275,7 +1276,8 @@ class _PageTitle extends StatelessWidget {
         Text(
           title,
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,

@@ -365,7 +365,8 @@ class _MyProfileScreenState extends State<MyProfileScreen> {
                   radius: 44,
                   backgroundColor: dark ? AppColors.ink700 : AppColors.ink100,
                   textStyle: TextStyle(
-                    fontSize: 28,
+                    fontFamily: AppTypography.heading,
+                    fontSize: context.typography.headingSize(28),
                     fontWeight: FontWeight.w800,
                     color: dark ? AppColors.ink100 : AppColors.ink600,
                   ),
@@ -398,7 +399,8 @@ class _MyProfileScreenState extends State<MyProfileScreen> {
             _displayName,
             textAlign: TextAlign.center,
             style: TextStyle(
-                fontSize: 18,
+                fontFamily: AppTypography.heading,
+                fontSize: context.typography.headingSize(18),
                 fontWeight: FontWeight.w800,
                 color: context.textStrong),
           ),
@@ -908,7 +910,8 @@ class _PageTitle extends StatelessWidget {
         Text(
           title,
           style: TextStyle(
-            fontSize: 24,
+            fontFamily: AppTypography.heading,
+            fontSize: context.typography.headingSize(24),
             fontWeight: FontWeight.w800,
             letterSpacing: -0.4,
             color: context.textStrong,
